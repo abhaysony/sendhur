@@ -15,9 +15,9 @@ header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #
 @media(max-width:380px){.brand small{display:none}}
 main{max-width:1640px;margin:0 auto;padding:36px clamp(14px,4vw,64px)}
 h1{font:600 clamp(2.2rem,5vw,3.8rem)/1.1 'Cormorant Garamond',serif;text-align:center;margin-bottom:28px}
-.g{columns:4 240px;column-gap:12px}
-.g button{display:block;width:100%;margin-bottom:12px;border:0;padding:0;background:#FFE3A8;border-radius:8px;overflow:hidden;cursor:pointer;break-inside:avoid;min-height:160px}
-.g img{display:block;width:100%}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,45%),1fr));gap:12px}
+.g button{position:relative;display:block;width:100%;aspect-ratio:4/5;border:0;padding:0;background:#FFE3A8;border-radius:8px;overflow:hidden;cursor:pointer}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 dialog{margin:auto;border:0;background:none;max-width:94vw}
 dialog::backdrop{background:rgba(0,0,0,.9)}
 dialog img{display:block;max-width:94vw;max-height:80vh}
@@ -33,7 +33,7 @@ var P=["31307953", "18526645", "33417234", "11255470", "33417236", "33485973", "
 var g=document.getElementById('g'),d=document.getElementById('d'),big=document.getElementById('big'),c=0,list=[];
 function show(i){c=(i+list.length)%list.length;big.src=list[c][1];if(!d.open)d.showModal()}
 function render(){list.forEach(function(x,i){var b=document.createElement('button'),m=new Image();m.loading='lazy';m.alt='Event photo '+(i+1);m.src=x[0];m.onerror=function(){b.remove()};b.appendChild(m);b.onclick=function(){show(i)};g.appendChild(b)})}
-function find(n){var ex=['jpg','jpeg','png','webp'];return new Promise(function(res){(function t(k){if(k>=ex.length)return res(null);var u='images/image'+n+'.'+ex[k],m=new Image();m.onload=function(){res(u)};m.onerror=function(){t(k+1)};m.src=u})(0)})}
+function find(n){var ex=['jpeg','jpg','JPEG','JPG','png','webp'];return new Promise(function(res){(function t(k){if(k>=ex.length*2)return res(null);var u=(k<ex.length?'images/':'')+'image'+n+'.'+ex[k%ex.length],m=new Image();m.onload=function(){res(u)};m.onerror=function(){t(k+1)};m.src=u})(0)})}
 var jobs=[];for(var n=1;n<=100;n++)jobs.push(find(n));
 Promise.all(jobs).then(function(r){var mine=r.filter(Boolean);
   list=mine.length?mine.map(function(u){return [u,u]}):P.map(function(u){return [u+'600',u+'1600']});render()});

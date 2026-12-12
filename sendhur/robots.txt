@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sendhurandavarevents.co.in/sitemap.xml

@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://images.pexels.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sendhur Andavar Events — Wedding Planner in Coimbatore</title>
 <meta name="description" content="Sendhur Andavar Event Management, Coimbatore — A–Z wedding planning, décor, photo &amp; video, DJ, welcome entry, birthdays, baby showers and corporate events. We create. You celebrate!">
@@ -496,7 +498,48 @@ footer::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-
 .mosaic>*{width:100%;min-width:0;aspect-ratio:1}
 .mosaic button{padding:0}
 .mosaic button img{position:absolute;inset:0;display:block}
+/* single enquiry form */
+.fm{min-height:0}
+.fld input.bad,.fld.bad textarea{border-color:#D1252B}
+.pkg{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1.5px solid var(--line);border-radius:4px;font-size:13px;color:var(--muted);cursor:pointer}
+.pkg input{width:20px;height:20px;accent-color:var(--orange);flex:none}
+.pkg b{display:block;color:var(--ink);font-size:15px}
+.budget{border:0;padding:0;margin:0;min-width:0}
+.budget legend{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--plum)}
+.budget output{display:block;margin-top:8px;font-family:var(--serif);font-size:1.8rem;color:var(--ink)}
+.dual{position:relative;height:34px;margin:6px 2px 0;background:linear-gradient(#E8DEC9,#E8DEC9) center/100% 4px no-repeat}
+.dual i{position:absolute;top:15px;height:4px;background:var(--orange)}
+.dual input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;margin:0;background:none;pointer-events:none}
+.dual input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:28px;height:28px;border-radius:50%;background:var(--ink);border:4px solid #fff;box-shadow:0 0 0 1.5px var(--ink);cursor:grab}
+.dual input::-moz-range-thumb{pointer-events:auto;width:20px;height:20px;border-radius:50%;background:var(--ink);border:4px solid #fff;cursor:grab}
+.budget .ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.msg-fab{position:fixed;right:18px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:56;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:var(--ink);border:3px solid #fff;box-shadow:0 10px 24px -6px rgba(38,35,31,.5);transition:transform .3s}
+.msg-fab:hover{transform:scale(1.08)}
+.msg-fab svg{width:26px;height:26px}
+@media(max-width:700px){.msg-fab{right:12px;width:52px;height:52px}.dock{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+.msg-pop{position:fixed;right:90px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:56;display:flex;align-items:center;gap:4px;padding:9px 6px 9px 16px;background:#fff;color:var(--ink);border:1px solid var(--pink);border-radius:16px 16px 4px 16px;box-shadow:0 12px 28px -10px rgba(38,35,31,.45);font-size:13px;line-height:1.4;animation:popIn .5s 1.5s both}
+.msg-pop b{display:block;font-size:15px}
+.msg-pop button{width:28px;height:28px;font-size:18px;line-height:1;cursor:pointer}
+@keyframes popIn{from{opacity:0;transform:translateX(14px);visibility:hidden}to{opacity:1;transform:none}}
+@media(max-width:700px){.msg-pop{right:72px}}
+@media(prefers-reduced-motion:reduce){.msg-pop{animation:none}}
+#faq{background:var(--cream)}
+#faq .wrap{max-width:860px}
+#faq h2{margin-bottom:24px}
+#faq details{border-bottom:1px solid var(--line);padding:16px 0}
+#faq summary{cursor:pointer;font-weight:700}
+#faq details p{margin-top:8px;color:var(--muted);line-height:1.8}
 </style>
+<link rel="canonical" href="https://sendhurandavarevents.co.in/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sendhurandavarevents.co.in/">
+<meta property="og:title" content="Sendhur Andavar Events — Wedding Planner in Coimbatore">
+<meta property="og:description" content="Sendhur Andavar Event Management, Coimbatore — A–Z wedding planning, décor, photo &amp; video, DJ, welcome entry, birthdays, baby showers and corporate events. We create. You celebrate!">
+<meta property="og:image" content="https://images.pexels.com/photos/31307953/pexels-photo-31307953.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://sendhurandavarevents.co.in/#business", "name": "Sendhur Andavar Event Management", "alternateName": "Sendhur Andavar Events", "url": "https://sendhurandavarevents.co.in/", "description": "A to Z wedding planning, décor and design, photography and video, DJ, welcome entry, birthdays, baby showers and corporate events.", "telephone": ["+918667348242", "+919976557589"], "email": "sendhurandavarevents@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "S-49, S Block, Kovaipudhur", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "areaServed": "Coimbatore", "sameAs": ["https://www.instagram.com/sendhur_andavar_events/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is Sendhur Andavar Events?", "acceptedAnswer": {"@type": "Answer", "text": "Sendhur Andavar Event Management is a wedding and events team in Kovaipudhur, Coimbatore."}}, {"@type": "Question", "name": "What services do you offer?", "acceptedAnswer": {"@type": "Answer", "text": "A to Z wedding planning, décor and design, photography and video, DJ, welcome entry, birthdays, baby showers and corporate events."}}, {"@type": "Question", "name": "Do you offer customized wedding packages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Share your event date, venue, requirements and budget range in the enquiry form and ask for a customized package."}}, {"@type": "Question", "name": "How do I book an event?", "acceptedAnswer": {"@type": "Answer", "text": "Send the enquiry form, message us on WhatsApp at +91 86673 48242, or call +91 86673 48242 or +91 99765 57589."}}, {"@type": "Question", "name": "Where is your office?", "acceptedAnswer": {"@type": "Answer", "text": "S-49, S Block, Kovaipudhur, Coimbatore."}}]}</script>
 </head>
 <body>
 
@@ -728,15 +771,23 @@ setTimeout(hide,4000);})();
   </div>
 </section>
 
+<section id="faq"><div class="wrap"><h2>Frequently asked <em>questions</em></h2>
+<details><summary>Who is Sendhur Andavar Events?</summary><p>Sendhur Andavar Event Management is a wedding and events team in Kovaipudhur, Coimbatore.</p></details>
+<details><summary>What services do you offer?</summary><p>A to Z wedding planning, décor and design, photography and video, DJ, welcome entry, birthdays, baby showers and corporate events.</p></details>
+<details><summary>Do you offer customized wedding packages?</summary><p>Yes. Share your event date, venue, requirements and budget range in the enquiry form and ask for a customized package.</p></details>
+<details><summary>How do I book an event?</summary><p>Send the enquiry form, message us on WhatsApp at +91 86673 48242, or call +91 86673 48242 or +91 99765 57589.</p></details>
+<details><summary>Where is your office?</summary><p>S-49, S Block, Kovaipudhur, Coimbatore.</p></details>
+</div></section>
+
 <!-- 7. ENQUIRY -->
 <section id="enquire">
   <div class="wrap enq-grid">
     <div class="enq-side fade">
       <p class="eyebrow">Plan Your Celebration</p>
       <h2>Tell us about <em>your day.</em></h2>
-      <p class="lead" style="margin-top:18px">Six quick taps and a few details — it takes about a minute. We'll come back with ideas, not a sales pitch.</p>
+      <p class="lead" style="margin-top:18px">One short form — it takes about a minute. We'll come back with ideas, not a sales pitch.</p>
       <div class="next">
-        <div><b>1</b><p><strong>You share the basics</strong>Event, city, guests, budget and the style you love.</p></div>
+        <div><b>1</b><p><strong>You share the basics</strong>Date, venue, requirements and budget range.</p></div>
         <div><b>2</b><p><strong>We get in touch</strong>A quick call or message to understand your vision.</p></div>
         <div><b>3</b><p><strong>You get a tailored plan</strong>Ideas, a rough budget split and next steps.</p></div>
       </div>
@@ -744,13 +795,26 @@ setTimeout(hide,4000);})();
     </div>
     <div class="fade">
       <form class="fm" id="fm" novalidate aria-label="Enquiry form">
-        <div class="fm-top">
-          <button type="button" class="fm-back" id="fmBack" aria-label="Previous step" hidden>‹</button>
-          <div class="fm-step" id="fmStep" aria-live="polite"></div>
-          <div class="fm-chip" id="fmChip"></div>
+        <h3>Send your <em>enquiry</em></h3>
+        <div class="fields">
+          <div class="fld" data-f="name"><label for="fName">Your name</label><input id="fName" autocomplete="name" placeholder="Full name"><p class="err">Please tell us your name.</p></div>
+          <div class="fld" data-f="phone"><label for="fPhone">Phone / WhatsApp</label><input id="fPhone" type="tel" autocomplete="tel" placeholder="+91 98765 43210"><p class="err">Please enter a valid phone number.</p></div>
+          <div class="fld" data-f="date"><label for="fDate">Event date</label><input id="fDate" type="date"><p class="err">Please pick your event date.</p></div>
+          <div class="fld" data-f="venue"><label for="fVenue">Venue details</label><input id="fVenue" placeholder="Venue name, area, city"><p class="err">Please add the venue or city.</p></div>
+          <div class="fld full" data-f="req"><label for="fReq">What are you looking for? (requirements)</label><textarea id="fReq" placeholder="Décor, photo &amp; video, DJ, catering, guest count, theme…"></textarea><p class="err">Please tell us your requirements.</p></div>
+          <label class="pkg full"><input type="checkbox" id="fPkg"><span><b>I want a customized package</b>We build it around your needs and budget.</span></label>
+          <fieldset class="budget full">
+            <legend>Budget range</legend>
+            <output id="bOut" aria-live="polite"></output>
+            <div class="dual"><i id="bFill"></i>
+              <input type="range" id="bMin" min="1" max="50" value="3" aria-label="Minimum budget in lakh rupees">
+              <input type="range" id="bMax" min="1" max="50" value="15" aria-label="Maximum budget in lakh rupees">
+            </div>
+            <div class="ticks"><span>₹1 lakh</span><span>₹50 lakh+</span></div>
+          </fieldset>
         </div>
-        <div class="fm-bar"><i id="fmBar"></i></div>
-        <div id="fmBody"></div>
+        <button type="submit" class="btn go">Send my enquiry</button>
+        <p class="fine" id="fmStatus" role="status">We only use your details to reply to this enquiry.</p>
       </form>
     </div>
   </div>
@@ -785,6 +849,9 @@ setTimeout(hide,4000);})();
   <a class="wa" id="fab" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
   <a class="ig" id="igDock" href="https://www.instagram.com/sendhur_andavar_events/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
 </aside>
+
+<div class="msg-pop" id="msgPop"><a href="https://wa.me/918667348242?text=Hello%20Sendhur%20Andavar%20Events%21%20%F0%9F%91%8B%0A%0AI%20would%20like%20to%20book%20you%20for%20my%20event.%20Please%20share%20the%20available%20dates%2C%20packages%20and%20pricing.%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer"><b>Want to book?</b>Message us on WhatsApp</a><button type="button" aria-label="Close message" onclick="this.parentNode.remove()">×</button></div>
+<a class="msg-fab" href="https://wa.me/918667348242?text=Hello%20Sendhur%20Andavar%20Events%21%20%F0%9F%91%8B%0A%0AI%20would%20like%20to%20book%20you%20for%20my%20event.%20Please%20share%20the%20available%20dates%2C%20packages%20and%20pricing.%0A%0AThank%20you%21" target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
   <button class="x" id="lbX" aria-label="Close">×</button>
@@ -895,139 +962,29 @@ document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'
 /* =====================================================================
    ENQUIRY FORM
    ===================================================================== */
-var EVENTS=[
-  {v:'Wedding',s:'Ceremony & all functions',id:13156145},
-  {v:'Engagement',s:'The start of forever',id:38697701},
-  {v:'Birthday',s:'Milestones, styled',id:14457430},
-  {v:'Baby Shower & Functions',s:'Soft, joyful setups',id:35457633},
-  {v:'Corporate event',s:'Launches, galas, offsites',id:261014},
-  {v:'Something else',s:'Décor, DJ, photo — tell us',id:33784992}];
-var CITIES=[
-  {v:'Coimbatore',s:'Our home city',id:13156145},
-  {v:'Tiruppur',s:'Nearby',id:36652861},
-  {v:'Erode',s:'Nearby',id:33417236},
-  {v:'Pollachi',s:'Nearby',id:12718058},
-  {v:'Salem',s:'Nearby',id:33485973},
-  {v:'Somewhere else',s:'Tell us where',id:1424615}];
-var BUDGETS=[
-  ['Under ₹3 lakh','Intimate & elegant'],['₹3 – 8 lakh','Warm & well-styled'],['₹8 – 15 lakh','Full-scale celebration'],
-  ['₹15 – 30 lakh','Grand & immersive'],['₹30 lakh & above','Royal, no limits'],['Not sure yet','Guide me']];
-var DUEL=[
-  [{id:33417236,v:'Royal & traditional'},{id:33485973,v:'Modern & minimal'}],
-  [{id:33331302,v:'Bold & festive'},{id:34303533,v:'Soft & romantic'}],
-  [{id:13156145,v:'Candlelit evening'},{id:36652861,v:'Sunlit & open-air'}]];
-var STEPS=['Event','City','Guests','Budget','Style','Details'];
-var S={step:0,event:'',city:'',guests:200,guestsSet:false,budget:'',styles:[],round:0,name:'',phone:'',email:'',date:'',note:''};
-var body=$('#fmBody'),bar=$('#fmBar'),stepEl=$('#fmStep'),chip=$('#fmChip'),back=$('#fmBack'),fm=$('#fm');
-
-function tile(o,sel,i){
-  return '<button type="button" class="tile" role="radio" aria-checked="'+(sel===o.v)+'" data-v="'+esc(o.v)+'">'
-   +'<img src="'+px(o.id,900)+'" srcset="'+set(o.id,[500,900,1400])+'" sizes="(min-width:760px) 280px, 45vw" alt="" loading="lazy" decoding="async">'
-   +'<span class="ck" aria-hidden="true">✓</span><span class="t"><b>'+esc(o.v)+'</b>'+(o.s?'<small>'+esc(o.s)+'</small>':'')+'</span></button>';
+var fm=$('#fm'),bMin=$('#bMin'),bMax=$('#bMax');
+function lakh(v){return '₹'+v+(+v===50?' lakh+':' lakh')}
+function budget(e){
+  var lo=+bMin.value,hi=+bMax.value;
+  if(lo>hi){if(e&&e.target===bMin){bMin.value=lo=hi}else{bMax.value=hi=lo}}
+  $('#bOut').textContent=lakh(lo)+' – '+lakh(hi);
+  var f=$('#bFill');f.style.left=((lo-1)/49*100)+'%';f.style.right=(100-(hi-1)/49*100)+'%';
+  bMin.style.zIndex=lo>25?3:1;bMax.style.zIndex=2;
 }
-function guestDesc(n){
-  return n<=80?'An intimate gathering.':n<=150?'A warm, close-knit celebration.':n<=300?'A joyful family-and-friends affair.':n<=500?'A grand celebration.':n<700?'A truly royal gathering.':'A royal spectacle — 700+ guests.'}
-function picks(){return [S.event,S.city,S.guestsSet,S.budget,S.styles.length===DUEL.length].filter(Boolean).length}
-
-function render(){
-  var st=S.step,h='';
-  stepEl.textContent='Step '+(st+1)+' of '+STEPS.length+' · '+STEPS[st];
-  chip.innerHTML='Picks <b>'+picks()+'</b>';
-  bar.style.width=((st+(st===STEPS.length-1?.6:.35))/STEPS.length*100)+'%';
-  back.hidden=(st===0);
-  if(st===0){
-    h='<h3>What are we <em>celebrating?</em></h3><p class="sub">Choose the occasion — weddings and everything around them.</p><div class="tiles" role="radiogroup" aria-label="Event type">'+EVENTS.map(function(o){return tile(o,S.event)}).join('')+'</div>';
-  }else if(st===1){
-    h='<h3>Where are you <em>celebrating?</em></h3><p class="sub">Pick your city — or tell us where you\'re celebrating.</p><div class="tiles" role="radiogroup" aria-label="City">'+CITIES.map(function(o){return tile(o,S.city)}).join('')+'</div>';
-  }else if(st===2){
-    var pct=(S.guests-50)/650*100;
-    h='<h3>How many people are <em>coming with you?</em></h3><p class="sub">A rough number is perfect — we can refine it later.</p>'
-     +'<div class="gst"><output id="gOut" aria-live="polite">'+(S.guests>=700?'700<small>+</small>':S.guests)+'</output><p class="desc" id="gDesc">'+guestDesc(S.guests)+'</p></div>'
-     +'<div class="rng"><input type="range" id="gRange" min="50" max="700" step="10" value="'+S.guests+'" aria-label="Number of guests" style="--p:'+pct+'%"><div class="ticks"><span>50</span><span>200</span><span>400</span><span>700+</span></div></div>'
-     +'<button type="button" class="btn go" id="gOk">Confirm</button>';
-  }else if(st===3){
-    h='<h3>What are you <em>planning to spend?</em></h3><p class="sub">For the whole celebration. This only helps us suggest the right ideas — nobody pressures you.</p><div class="opts" role="radiogroup" aria-label="Budget">'
-     +BUDGETS.map(function(b){return '<button type="button" class="opt" role="radio" aria-checked="'+(S.budget===b[0])+'" data-v="'+esc(b[0])+'"><b>'+esc(b[0])+'</b><small>'+esc(b[1])+'</small></button>'}).join('')+'</div>';
-  }else if(st===4){
-    var r=DUEL[S.round];
-    h='<h3>Which one feels more <em>like you?</em></h3><p class="sub">Round '+(S.round+1)+' of '+DUEL.length+' — tap the one that feels right.</p>'
-     +'<div class="duel" role="radiogroup" aria-label="Style choice">'+r.map(function(o){return tile({v:o.v,s:'',id:o.id},S.styles[S.round])}).join('')+'<span class="or" aria-hidden="true">or</span></div>'
-     +'<div class="dots" aria-hidden="true">'+DUEL.map(function(_,i){return '<i class="'+(i<=S.round?'on':'')+'"></i>'}).join('')+'</div>';
-  }else{
-    h='<h3>Almost there — <em>how do we reach you?</em></h3><p class="sub">Share a few details and we\'ll come back with ideas.</p>'
-     +'<div class="fields">'
-     +'<div class="fld" data-f="name"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" value="'+esc(S.name)+'" placeholder="Full name"><p class="err">Please tell us your name.</p></div>'
-     +'<div class="fld" data-f="phone"><label for="fPhone">Phone / WhatsApp</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="'+esc(S.phone)+'" placeholder="+91 98765 43210"><p class="err">Please enter a valid phone number.</p></div>'
-     +'<div class="fld" data-f="email"><label for="fEmail">Email <span style="opacity:.6;letter-spacing:0;text-transform:none">(optional)</span></label><input id="fEmail" name="email" type="email" autocomplete="email" value="'+esc(S.email)+'" placeholder="you@email.com"><p class="err">That email doesn\'t look right.</p></div>'
-     +'<div class="fld"><label for="fDate">Event date <span style="opacity:.6;letter-spacing:0;text-transform:none">(if fixed)</span></label><input id="fDate" name="date" type="date" value="'+esc(S.date)+'"></div>'
-     +'<div class="fld full"><label for="fNote">Anything else we should know? <span style="opacity:.6;letter-spacing:0;text-transform:none">(optional)</span></label><textarea id="fNote" name="note" placeholder="Venue ideas, functions, themes, family traditions…">'+esc(S.note)+'</textarea></div></div>'
-     +'<button type="submit" class="btn go">Send my enquiry</button><p class="fine">We only use your details to reply to this enquiry.</p>';
-  }
-  body.innerHTML=h;
-  body.style.animation='none';void body.offsetWidth;body.style.animation='';
-  bind();
-}
-
-function advance(){if(S.step<STEPS.length-1){S.step++;render();scrollFm()}}
-function scrollFm(){var r=fm.getBoundingClientRect();if(r.top<80||r.top>window.innerHeight*.5)window.scrollTo({top:window.scrollY+r.top-(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hdr'))||72)-14,behavior:'smooth'})}
-
-function bind(){
-  var st=S.step;
-  if(st===0||st===1){
-    $$('.tile',body).forEach(function(b){b.addEventListener('click',function(){
-      S[st===0?'event':'city']=b.dataset.v;$$('.tile',body).forEach(function(x){x.setAttribute('aria-checked',x===b)});chip.innerHTML='Picks <b>'+picks()+'</b>';setTimeout(advance,380)})});
-  }else if(st===2){
-    var rg=$('#gRange'),out=$('#gOut'),ds=$('#gDesc');
-    rg.addEventListener('input',function(){var v=+rg.value;S.guests=v;S.guestsSet=true;rg.style.setProperty('--p',((v-50)/650*100)+'%');out.innerHTML=v>=700?'700<small>+</small>':v;ds.textContent=guestDesc(v)});
-    $('#gOk').addEventListener('click',function(){S.guestsSet=true;advance()});
-  }else if(st===3){
-    $$('.opt',body).forEach(function(b){b.addEventListener('click',function(){S.budget=b.dataset.v;$$('.opt',body).forEach(function(x){x.setAttribute('aria-checked',x===b)});chip.innerHTML='Picks <b>'+picks()+'</b>';setTimeout(advance,380)})});
-  }else if(st===4){
-    $$('.tile',body).forEach(function(b){b.addEventListener('click',function(){
-      S.styles[S.round]=b.dataset.v;$$('.tile',body).forEach(function(x){x.setAttribute('aria-checked',x===b)});
-      setTimeout(function(){if(S.round<DUEL.length-1){S.round++;render()}else{chip.innerHTML='Picks <b>'+picks()+'</b>';advance()}},420)})});
-  }else{
-    ['name','phone','email','date','note'].forEach(function(k){var el=body.querySelector('[name="'+k+'"]');if(el)el.addEventListener('input',function(){S[k]=el.value;var f=el.closest('.fld');if(f)f.classList.remove('bad')})});
-    var d=$('#fDate');if(d){var t=new Date();d.min=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)}
-  }
-}
-back.addEventListener('click',function(){
-  if(S.step===4&&S.round>0){S.round--;render();return}
-  if(S.step>0){S.step--;if(S.step===4)S.round=DUEL.length-1;render()}
-});
-
-function summary(){
-  var rows=[['Event',S.event],['City',S.city],['Guests',S.guests>=700?'700+':'About '+S.guests],['Budget',S.budget],['Style',S.styles.filter(Boolean).join(' · ')],['Date',S.date],['Name',S.name],['Phone',S.phone],['Email',S.email],['Note',S.note]];
-  return rows.filter(function(r){return r[1]});
-}
-function messageText(){return 'Hello Sendhur Andavar Events! I\'d like to enquire.\n\n'+summary().map(function(r){return '• '+r[0]+': '+r[1]}).join('\n')}
-
+bMin.addEventListener('input',budget);bMax.addEventListener('input',budget);budget();
+(function(){var t=new Date();$('#fDate').min=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)})();
+fm.addEventListener('input',function(e){var f=e.target.closest('.fld');if(f)f.classList.remove('bad')});
 fm.addEventListener('submit',function(e){
   e.preventDefault();
-  if(S.step!==STEPS.length-1)return;
-  var bad=false;
-  function chk(k,ok){var f=body.querySelector('[data-f="'+k+'"]');if(f)f.classList.toggle('bad',!ok);if(!ok)bad=true}
-  chk('name',S.name.trim().length>1);
-  chk('phone',/^[+\d][\d\s\-()]{7,17}$/.test(S.phone.trim()));
-  chk('email',!S.email.trim()||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(S.email.trim()));
-  if(bad){var f=body.querySelector('.fld.bad input');if(f)f.focus();return}
-  var msg=messageText(),link='';
-  if(waOK)link='https://wa.me/'+waNum+'?text='+encodeURIComponent(msg);
-  else if(SHREE.email)link='mailto:'+SHREE.email+'?subject='+encodeURIComponent('Enquiry — '+(S.event||'Event')+(S.city?' · '+S.city:''))+'&body='+encodeURIComponent(msg);
-  if(!link&&SHREE.igUser){link='https://ig.me/m/'+SHREE.igUser;igOnly=true}
-  stepEl.textContent='All done';chip.innerHTML='Picks <b>'+picks()+'</b>';bar.style.width='100%';back.hidden=true;
-  body.innerHTML='<div class="done"><div class="ok" aria-hidden="true">✓</div><h3>Thank you, <em>'+esc(S.name.trim().split(' ')[0])+'!</em></h3>'
-    +'<p class="sub" style="max-width:440px;margin:10px auto 0">'+(igOnly?'Tap “Copy enquiry”, then message us on Instagram and paste it — we\'ll reply there.':link?'Your enquiry is ready to send — tap the button below if it didn\'t open automatically.':'Your enquiry is noted below. Please copy it and share it with us.')+'</p>'
-    +'<dl>'+summary().map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>'}).join('')+'</dl>'
-    +'<div class="acts">'+(link?'<a class="btn" id="sendLink" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">'+(waOK?'Send on WhatsApp':igOnly?'Message on Instagram':'Send by email')+'</a>':'')
-    +'<button type="button" class="btn ghost" id="copyBtn">Copy enquiry</button><button type="button" class="btn ghost" id="againBtn">Start over</button></div></div>';
-  body.style.animation='none';void body.offsetWidth;body.style.animation='';
-  $('#copyBtn').addEventListener('click',function(){var b=this,done=function(){b.textContent='Copied ✓'};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,done)}else{var ta=document.createElement('textarea');ta.value=msg;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}document.body.removeChild(ta);done()}});
-  $('#againBtn').addEventListener('click',function(){S={step:0,event:'',city:'',guests:200,guestsSet:false,budget:'',styles:[],round:0,name:'',phone:'',email:'',date:'',note:''};render()});
-  if(link&&!igOnly){try{window.open(link,'_blank','noopener')}catch(_){}}
-  scrollFm();
+  var v={name:$('#fName').value.trim(),phone:$('#fPhone').value.trim(),date:$('#fDate').value,venue:$('#fVenue').value.trim(),req:$('#fReq').value.trim()},first=null;
+  var ok={name:v.name.length>1,phone:/^[+\d][\d\s\-()]{7,17}$/.test(v.phone),date:!!v.date&&v.date>=$('#fDate').min,venue:!!v.venue,req:!!v.req};
+  Object.keys(ok).forEach(function(k){var f=fm.querySelector('[data-f="'+k+'"]');f.classList.toggle('bad',!ok[k]);if(!ok[k]&&!first)first=f.querySelector('input,textarea')});
+  if(first){first.focus();return}
+  var msg="Hello Sendhur Andavar Events! I'd like to enquire.\n\n• Name: "+v.name+'\n• Phone: '+v.phone+'\n• Event date: '+v.date+'\n• Venue: '+v.venue+'\n• Requirements: '+v.req+'\n• Customized package: '+($('#fPkg').checked?'Yes':'No')+'\n• Budget: '+$('#bOut').textContent;
+  var link=waOK?'https://wa.me/'+waNum+'?text='+encodeURIComponent(msg):'mailto:'+SHREE.email+'?subject=Enquiry&body='+encodeURIComponent(msg);
+  window.open(link,'_blank','noopener');
+  $('#fmStatus').innerHTML='Your enquiry is ready — press send in '+(waOK?'WhatsApp':'your email app')+'. <a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">Didn\'t open? Tap here.</a>';
 });
-render();
 
 /* ---------- hero typing ---------- */
 (function(){

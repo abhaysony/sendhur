@@ -532,6 +532,39 @@ footer::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-
 #faq{position:relative;background:linear-gradient(rgba(38,35,31,.82),rgba(38,35,31,.88)),url("https://images.pexels.com/photos/33485973/pexels-photo-33485973.jpeg?auto=compress&cs=tinysrgb&w=1920") center/cover no-repeat}
 #faq h2{color:#fff;text-align:center}
 #faq details{background:rgba(255,255,255,.97);border:0;border-left:4px solid var(--orange);border-radius:8px;padding:18px 20px;margin-bottom:12px}
+
+/* ---------- compact enquiry form ---------- */
+#enquire{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+.fm{min-height:0;padding:clamp(16px,2.2vw,26px)}
+.fm h3{font-size:clamp(1.6rem,2.6vw,2rem)}
+.fm .grp{margin:14px 0 8px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:700;line-height:1.4;color:var(--teal-d)}
+.fm .grp small{font-weight:400;color:var(--muted);margin-left:6px}
+.fm .fields{margin-top:0;grid-template-columns:1fr 1fr;gap:10px}
+.fm .fields>*{min-width:0;grid-column:auto}
+.fm .fields .wide,.fm .fields .span2,.fm .fields .full{grid-column:1/-1}
+.fm .fld label{margin-bottom:3px;font-size:12px;letter-spacing:0;text-transform:none;line-height:1.4}
+.fm .fld input,.fm .fld select,.fm .fld textarea{width:100%;height:40px;min-height:0;padding:7px 10px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:4px}
+.fm .fld textarea{height:62px;resize:vertical}
+.fm .fld select:focus{outline:0;border-color:var(--magenta);box-shadow:0 0 0 4px rgba(38,35,31,.12)}
+.fm .fld.bad input{border-color:#D1252B}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:block;padding:4px 11px;border:1.5px solid var(--line);border-radius:999px;font-size:12.5px;line-height:1.6;transition:.2s}
+.chips input:checked+span{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.chips input:focus-visible+span{outline:2px solid var(--orange);outline-offset:2px}
+.fm .fields .half{grid-column:span 1}
+.fm .go{margin-top:14px;width:100%}
+.fm .fine{margin-top:8px}
+@media(min-width:760px){
+.fm .fields{grid-template-columns:repeat(6,minmax(0,1fr))}
+.fm .fields>*{grid-column:span 2}
+.fm .fields .wide{grid-column:span 2}
+.fm .fields .span2{grid-column:span 4}
+.fm .fields .full{grid-column:1/-1}
+.fm .fields .half{grid-column:span 3}
+}
+@media(max-width:759px){.fm .fields .half{grid-column:1/-1}}
 </style>
 <link rel="canonical" href="https://sendhurandavarevents.co.in/">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -790,27 +823,31 @@ setTimeout(hide,4000);})();
     </div>
     <div class="fade">
       <form class="fm" id="fm" novalidate aria-label="Enquiry form">
-        <h3>Send your <em>enquiry</em></h3>
-        <div class="fields">
-          <div class="fld" data-f="name"><label for="fName">Your name</label><input id="fName" autocomplete="name" placeholder="Full name"><p class="err">Please tell us your name.</p></div>
-          <div class="fld" data-f="phone"><label for="fPhone">Phone / WhatsApp</label><input id="fPhone" type="tel" autocomplete="tel" placeholder="+91 98765 43210"><p class="err">Please enter a valid phone number.</p></div>
-          <div class="fld" data-f="date"><label for="fDate">Event date</label><input id="fDate" type="date"><p class="err">Please pick your event date.</p></div>
-          <div class="fld" data-f="venue"><label for="fVenue">Venue details</label><input id="fVenue" placeholder="Venue name, area, city"><p class="err">Please add the venue or city.</p></div>
-          <div class="fld full" data-f="req"><label for="fReq">What are you looking for? (requirements)</label><textarea id="fReq" placeholder="Décor, photo &amp; video, DJ, catering, guest count, theme…"></textarea><p class="err">Please tell us your requirements.</p></div>
-          <label class="pkg full"><input type="checkbox" id="fPkg"><span><b>I want a customized package</b>We build it around your needs and budget.</span></label>
-          <fieldset class="budget full">
-            <legend>Budget range</legend>
-            <output id="bOut" aria-live="polite"></output>
-            <div class="dual"><i id="bFill"></i>
-              <input type="range" id="bMin" min="1" max="50" value="3" aria-label="Minimum budget in lakh rupees">
-              <input type="range" id="bMax" min="1" max="50" value="15" aria-label="Maximum budget in lakh rupees">
-            </div>
-            <div class="ticks"><span>₹1 lakh</span><span>₹50 lakh+</span></div>
-          </fieldset>
-        </div>
-        <button type="submit" class="btn go">Send my enquiry</button>
-        <p class="fine" id="fmStatus" role="status">We only use your details to reply to this enquiry.</p>
-      </form>
+<h3>Plan your <em>perfect event</em></h3>
+<p class="grp">Your details</p>
+<div class="fields">
+<div class="fld " data-f="name"><label for="f_name">Full name *</label><input id="f_name" name="name" type="text" placeholder="Your full name" autocomplete="name"><p class="err">Please tell us your name.</p></div>
+<div class="fld " data-f="phone"><label for="f_phone">Contact number *</label><input id="f_phone" name="phone" type="tel" placeholder="Mobile number" autocomplete="tel"><p class="err">Please enter a valid number.</p></div>
+<div class="fld wide" data-f="email"><label for="f_email">Email (optional)</label><input id="f_email" name="email" type="email" placeholder="you@example.com" autocomplete="email"><p class="err">Please check the email.</p></div>
+</div>
+<p class="grp">Event details</p>
+<div class="fields">
+<div class="fld "><label for="f_eventType">Event type *</label><select id="f_eventType" name="eventType"><option value="Wedding">Wedding</option><option value="Engagement">Engagement</option><option value="Reception">Reception</option><option value="Birthday Party">Birthday Party</option><option value="Baby Shower">Baby Shower</option><option value="Corporate Event">Corporate Event</option><option value="Anniversary">Anniversary</option><option value="Private Party">Private Party</option><option value="Other">Other</option></select></div>
+<div class="fld " data-f="eventDate"><label for="f_eventDate">Event date</label><input id="f_eventDate" name="eventDate" type="date" placeholder="" ></div>
+<div class="fld "><label for="f_guests">Expected guests</label><select id="f_guests" name="guests"><option>Below 50</option><option>50–100</option><option selected>100–200</option><option>200–500</option><option>500–1000</option><option>1000+</option></select></div>
+<div class="fld "><label for="f_venueStatus">Venue status</label><select id="f_venueStatus" name="venueStatus"><option>Already booked</option><option>Need venue suggestions</option><option>Not decided yet</option></select></div>
+<div class="fld span2" data-f="venue"><label for="f_venue">Venue / location</label><input id="f_venue" name="venue" type="text" placeholder="Venue name, area or city" ></div>
+</div>
+<p class="grp">Services required <small>select all you need</small></p>
+<div class="chips" id="svc"></div>
+<div class="fields">
+<div class="fld full"><label for="f_req">Your requirements</label><textarea id="f_req" name="requirements" rows="2"></textarea></div>
+<div class="fld half"><label for="f_budget">Estimated budget</label><select id="f_budget" name="budget"><option>Not decided</option><option>Below ₹50,000</option><option>₹50,000 – ₹1 Lakh</option><option>₹1 – ₹3 Lakhs</option><option>₹3 – ₹5 Lakhs</option><option>₹5 – ₹10 Lakhs</option><option>Above ₹10 Lakhs</option></select></div>
+<div class="fld half"><label for="f_package">Package preference</label><select id="f_package" name="package"><option>Fully customised package</option><option>Complete event management</option><option>Selected services only</option><option>Need expert suggestions</option></select></div>
+</div>
+<button type="submit" class="btn go">Send my enquiry</button>
+<p class="fine" id="fmStatus" role="status">Our team will contact you to discuss your event.</p>
+</form>
     </div>
   </div>
 </section>
@@ -965,25 +1002,76 @@ document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'
 /* =====================================================================
    ENQUIRY FORM
    ===================================================================== */
-var fm=$('#fm'),bMin=$('#bMin'),bMax=$('#bMax');
-function lakh(v){return '₹'+v+(+v===50?' lakh+':' lakh')}
-function budget(e){
-  var lo=+bMin.value,hi=+bMax.value;
-  if(lo>hi){if(e&&e.target===bMin){bMin.value=lo=hi}else{bMax.value=hi=lo}}
-  $('#bOut').textContent=lakh(lo)+' – '+lakh(hi);
-  var f=$('#bFill');f.style.left=((lo-1)/49*100)+'%';f.style.right=(100-(hi-1)/49*100)+'%';
-  bMin.style.zIndex=lo>25?3:1;bMax.style.zIndex=2;
+var fm=$('#fm');
+var EV = {
+  "Wedding": {
+    services: ["Wedding Planning", "Stage Decoration", "Floral Decoration", "Mandap Setup", "Entrance Decoration", "Catering", "Photography & Videography", "DJ & Sound", "Guest Management", "Lighting"],
+    hint: "Share the couple's names, wedding functions, preferred theme and any special arrangements.",
+    placeholder: "Example: We need decor for Haldi, Mehendi and wedding. Preferred theme is pastel floral..."
+  },
+  "Engagement": {
+    services: ["Ring Ceremony Setup", "Stage Decoration", "Floral Decoration", "Entrance Decoration", "Catering", "Photography & Videography", "DJ & Sound", "Lighting"],
+    hint: "Tell us about the couple, ring ceremony theme and stage preferences.",
+    placeholder: "Example: Intimate ring ceremony for 150 guests with a floral stage..."
+  },
+  "Reception": {
+    services: ["Reception Stage", "Floral Decoration", "Grand Entrance", "Catering", "Photography & Videography", "DJ & Sound", "LED Screen", "Lighting"],
+    hint: "Share the reception theme, stage design and guest arrangements.",
+    placeholder: "Example: Elegant reception setup with LED backdrop and grand entrance..."
+  },
+  "Birthday Party": {
+    services: ["Birthday Theme Decoration", "Balloon Decoration", "Birthday Stage", "Cake Arrangement", "Photography", "DJ & Music", "Games & Entertainment", "Catering"],
+    hint: "Tell us the birthday person's name, age, preferred theme and cake preferences.",
+    placeholder: "Example: 1st birthday party with a jungle theme, cake table and kids' games..."
+  },
+  "Baby Shower": {
+    services: ["Traditional Theme Decoration", "Floral Decoration", "Stage Setup", "Welcome Board", "Photography", "Games & Activities", "Catering", "Return Gifts"],
+    hint: "Share the parents-to-be's names, preferred theme, rituals and special arrangements.",
+    placeholder: "Example: Pastel floral baby shower with stage decor, games and catering..."
+  },
+  "Corporate Event": {
+    services: ["Conference Setup", "Stage & Podium", "LED Screen & Projector", "Branding & Banners", "Sound & Lighting", "Catering", "Photography & Videography", "Guest Registration", "Anchor & Entertainment"],
+    hint: "Tell us the company name, event purpose, agenda, branding and VIP arrangements.",
+    placeholder: "Example: Annual company meet for 250 attendees with stage, LED screen and registration desk..."
+  },
+  "Anniversary": {
+    services: ["Anniversary Theme Decoration", "Stage Setup", "Floral Decoration", "Candlelight Setup", "Photography", "DJ & Music", "Catering", "Special Surprise Setup"],
+    hint: "Share the couple's names, anniversary year, preferred theme and surprise ideas.",
+    placeholder: "Example: 25th anniversary dinner with elegant floral decor and a photo area..."
+  },
+  "Private Party": {
+    services: ["Theme Decoration", "Venue Setup", "DJ & Music", "Catering", "Photography", "Lighting", "Entertainment", "Bar Setup"],
+    hint: "Tell us the occasion, party theme, music preference and special arrangements.",
+    placeholder: "Example: Private evening party for 80 guests with DJ, food and ambient lighting..."
+  },
+  "Other": {
+    services: ["Decoration", "Catering", "Photography & Videography", "DJ & Sound", "Lighting", "Entertainment", "Complete Event Management"],
+    hint: "Describe your event and the services you may need.",
+    placeholder: "Please describe your event and what you have in mind..."
+  }
+};
+var evSel=$('#f_eventType'),fDate=$('#f_eventDate'),fReq=$('#f_req');
+function renderSvc(){
+  var o=EV[evSel.value];
+  $('#svc').innerHTML=o.services.map(function(s){return '<label><input type="checkbox" name="services" value="'+esc(s)+'"><span>'+esc(s)+'</span></label>'}).join('');
+  fReq.placeholder=o.hint;
 }
-bMin.addEventListener('input',budget);bMax.addEventListener('input',budget);budget();
-(function(){var t=new Date();$('#fDate').min=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)})();
+evSel.addEventListener('change',renderSvc);renderSvc();
+(function(){var t=new Date();fDate.min=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)})();
 fm.addEventListener('input',function(e){var f=e.target.closest('.fld');if(f)f.classList.remove('bad')});
 fm.addEventListener('submit',function(e){
   e.preventDefault();
-  var v={name:$('#fName').value.trim(),phone:$('#fPhone').value.trim(),date:$('#fDate').value,venue:$('#fVenue').value.trim(),req:$('#fReq').value.trim()},first=null;
-  var ok={name:v.name.length>1,phone:/^[+\d][\d\s\-()]{7,17}$/.test(v.phone),date:!!v.date&&v.date>=$('#fDate').min,venue:!!v.venue,req:!!v.req};
-  Object.keys(ok).forEach(function(k){var f=fm.querySelector('[data-f="'+k+'"]');f.classList.toggle('bad',!ok[k]);if(!ok[k]&&!first)first=f.querySelector('input,textarea')});
+  function v(n){return $('#f_'+n).value.trim()}
+  var ok={name:v('name').length>1,phone:/^[+\d][\d\s\-()]{7,17}$/.test(v('phone')),email:!v('email')||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email')),eventDate:!fDate.value||fDate.value>=fDate.min},first=null;
+  Object.keys(ok).forEach(function(k){var f=fm.querySelector('[data-f="'+k+'"]');f.classList.toggle('bad',!ok[k]);if(!ok[k]&&!first)first=f.querySelector('input')});
   if(first){first.focus();return}
-  var msg="Hello Sendhur Andavar Events! I'd like to enquire.\n\n• Name: "+v.name+'\n• Phone: '+v.phone+'\n• Event date: '+v.date+'\n• Venue: '+v.venue+'\n• Requirements: '+v.req+'\n• Customized package: '+($('#fPkg').checked?'Yes':'No')+'\n• Budget: '+$('#bOut').textContent;
+  var s=$$('#svc input:checked').map(function(x){return x.value}).join(', ');
+  var msg=["Hello Sendhur Andavar Events! I'd like to enquire.",'',
+    '• Name: '+v('name'),'• Phone: '+v('phone'),'• Email: '+(v('email')||'Not provided'),
+    '• Event type: '+v('eventType'),'• Event date: '+(fDate.value||'Not decided'),'• Guests: '+v('guests'),
+    '• Venue status: '+v('venueStatus'),'• Venue: '+(v('venue')||'Not specified'),
+    '• Services: '+(s||'Not selected'),'• Requirements: '+(v('req')||'Not provided'),
+    '• Budget: '+v('budget'),'• Package: '+v('package')].join('\n');
   var link=waOK?'https://wa.me/'+waNum+'?text='+encodeURIComponent(msg):'mailto:'+SHREE.email+'?subject=Enquiry&body='+encodeURIComponent(msg);
   window.open(link,'_blank','noopener');
   $('#fmStatus').innerHTML='Your enquiry is ready — press send in '+(waOK?'WhatsApp':'your email app')+'. <a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">Didn\'t open? Tap here.</a>';
